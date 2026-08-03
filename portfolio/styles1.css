@@ -1,0 +1,104 @@
+html {
+    background-color: #e4ded0;
+}
+
+body {
+    font-family: Lato, sans-serif;
+}
+
+#title {
+    text-align: center;
+    color: #181619;
+}
+
+.subheading {
+    text-align: center;
+    color: red;
+}
+
+#barra_princ {
+    scale: calc(2.5);
+}
+
+/* Container que centraliza os botões */
+.social-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px; /* Espaçamento entre os botões */
+    flex-wrap: wrap; /* Permite quebrar linha em telas pequenas/celulares */
+    margin-top: 20px;
+}
+
+/* Estilo base dos botões */
+.btn-social {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; /* Espaço entre o ícone e o texto */
+    width: 220px;
+    padding: 10px 20px;
+    background-color: #181619;
+    color: #ffffff;
+    text-decoration: none; /* Remove o sublinhado do link */
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease; /* Transição suave no hover */
+}
+
+/* Efeito ao passar o mouse por cima (Hover) */
+.btn-social:hover {
+    transform: translateY(-3px); /* Leve elevação do botão */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Cores específicas no hover (Opcional) */
+.btn-social.github:hover {
+    background-color: #333333;
+}
+
+.btn-social.linkedin:hover {
+    background-color: #0077b5;
+}
+
+.btn-social.instagram:hover {
+    background-color: #e4405f;
+}
+
+.btn-social.email:hover {
+    background-color: #7dbeb8;
+    color: #181619;
+}
+
+/* ========================================================
+   1. REGRA PARA CELULARES (Telas até 600px)
+   ======================================================== */
+@media (max-width: 600px) {
+    #title {
+        font-size: 24px; /* Diminui o título para não quebrar feio a linha */
+    }
+
+    .btn-social {
+        width: 90%; /* Em celulares, o botão ocupa 90% da largura da tela */
+        max-width: 320px; /* Garante que não fique exageradamente grande */
+        padding: 14px 20px; /* Botões ligeiramente maiores para facilitar o toque */
+    }
+
+    #barra_princ {
+        scale: calc(1.5); /* Diminui a escala da barra no celular para não transbordar a tela */
+    }
+}
+
+/* ========================================================
+   2. REGRA PARA COMPUTADORES (Telas maiores que 601px)
+   ======================================================== */
+@media (min-width: 601px) {
+    #title {
+        font-size: 32px;
+    }
+
+    .btn-social {
+        width: 240px; /* Largura fixa ideal para computadores */
+    }
+}
